@@ -1,0 +1,62 @@
+.h1
+{
+display: flex; 
+font-size: medium; 
+gap: 350px; 
+background-color: black;
+ color: white;
+}
+.h2
+{
+ display:flex;
+ font-size:xx-large; 
+ background-color: green;   
+}
+#hi{
+    text-align: center; display: block;
+}
+.mat
+{
+    font-size:medium;
+}
+.art
+{
+    background-color: black;
+    color: white;
+    width: 500px;
+}
+.pic
+{
+
+    display: flex;
+    height: 200px;
+    width: 300px;
+    
+}
+#para
+{
+    font-size:small;
+    height: 100px;
+    width: 300px;
+}
+.h5
+{
+    display: flex;
+}
+.h4
+{
+    background-color: black; color: white;display: flex; gap: 225px;
+}
+.h3
+{
+    margin-left: 100px;
+    margin-right: 50px;
+}
+.main
+{
+    width: 1350px;
+}
+.birds
+{
+    margin-right: 200px;
+}
