@@ -1,0 +1,101 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Header */
+header .col-12 {
+    background-color: purple;
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: 115px;
+}
+
+/* Sidebar */
+aside .col-2 {
+    background-color: rgb(64, 244, 202);
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: calc(100vh - 250px);
+}
+
+/* Content 1 */
+.subset .col-12.side {
+    background: linear-gradient(to bottom right, purple, rgb(82, 82, 203), rgb(64, 244, 202));
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: 230px; /* adjust height */
+    margin-bottom: 10px;
+}
+
+/* Content 2 and 3 */
+.subset .sub .col-6.side:first-child {
+    background: linear-gradient(to bottom right, purple, rgb(82, 82, 203), rgb(64, 244, 202));
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: 150px; /* adjust height */
+}
+
+.subset .sub .col-6.side:last-child {
+    background: linear-gradient(to bottom right, purple, rgb(82, 82, 203), rgb(64, 244, 202));
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: 150px; /* adjust height */
+}
+
+/* Footer */
+footer .col-12 {
+    background-color: purple;
+    color: white;
+    font-weight: bold;
+    border: 5px solid black;
+    height: 115px;
+}
+
+/* Layout widths */
+@media (min-width:1024px) {
+    .col-1  { width: 8.33%; }
+    .col-2  { width: 16.66%; }
+    .col-3  { width: 25%; }
+    .col-4  { width: 33.33%; }
+    .col-5  { width: 41.66%; }
+    .col-6  { width: 50%; }
+    .col-7  { width: 58.33%; }
+    .col-8  { width: 66.66%; }
+    .col-9  { width: 75%; }
+    .col-10 { width: 83.33%; }
+    .col-11 { width: 91.66%; }
+    .col-12 { width: 100%; }
+}
+
+/* Flex layout for aside */
+aside {
+    display: flex;
+    gap: 10px;
+    margin: 10px;
+}
+
+.sub {
+    display: flex;
+    gap: 10px;
+}

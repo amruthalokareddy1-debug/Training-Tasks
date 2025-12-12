@@ -1,0 +1,132 @@
+body
+{
+    overflow-y: scroll;
+    overflow-x: hidden;
+}.nav {
+    display: flex;
+    margin-left: 200px;
+    font-display: block;
+
+}
+
+.home {
+    color: green;
+}
+
+.info {
+    margin-left: 300px;
+    font-size: smaller;
+    display: inline-flex;
+    gap: 50px;
+    margin-right: 100px;
+    font: bolder;
+}
+
+.first {
+    background-color: green;
+    width: 400px;
+    height: 200px;
+    color: white;
+    padding: 5px;
+    margin-left: 0px;
+    text-align:center;
+}
+
+.second {
+    background-color: green;
+    width: 300px;
+    height: 200px;
+    color: white;
+    padding: 5px;
+    margin-left: 0px;
+    text-align: center;
+}
+
+.third {
+    background-color: green;
+    width: 300px;
+    color: white;
+    height: 200px;
+    padding: 5px;
+    margin-left: 0px;
+ text-align: center;}
+
+.opac {
+    display: flex;
+    width: 1650px;
+    height: 100px;
+}
+
+.main {
+    width: 1200px;
+}
+
+.f {
+    font-size: large;
+}
+
+.s {
+    font-size: large;
+}
+
+.t {
+    font-size: large;
+}
+
+.para {
+    text-align: center;
+    margin-top: 125px;
+}
+
+
+
+.m img {
+    margin-left: 500px;
+    margin-right: 100px;
+    padding-bottom: 10px;
+}
+
+
+
+.m {
+    height: 500px;
+    width: 100%;
+    background-image: url("https://img.freepik.com/free-photo/sided-view-young-girl-talking-therapist_23-2150136592.jpg?semt=ais_hybrid&w=740&q=80"); /* make sure path is correct */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content-box {
+    display: flex;
+    align-items: center;
+    gap: 480px; /* space between text and video icon */
+}
+
+.text-box h1, .text-box p {
+    color: white;
+}
+
+.btn1 {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+.btn2 {
+    padding: 10px 20px;
+    border: none;
+}
+
+.video-box i {
+    font-size: 50px;
+    color: white;
+    background-color: green;
+    padding: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+}

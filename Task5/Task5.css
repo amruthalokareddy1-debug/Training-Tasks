@@ -1,0 +1,552 @@
+
+body {
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+.para {
+    display: flex;
+    gap: 20px;
+    color: white;
+}
+
+.main {
+    background-color: rgb(5, 6, 83);
+    display: flex;
+    position: sticky;
+    top: 0%;
+}
+ 
+.content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 175px;
+    height: 100px;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.content a:hover {
+    color: orangered;
+}
+
+.menu:hover .content {
+    display: block;
+    flex-direction: column;
+}
+
+.menu:hover .login {
+    background-color: white;
+    color: black;
+}
+
+.content a {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+/*img
+{
+    width:1340px;
+}*/
+
+.side {
+    width: 35%;
+}
+
+.main1 {
+    display: flex;
+    background-color: #f9f9f9;
+    height: 100px;
+    gap: 100px;
+}
+
+.sec-main {
+    width: 60%;
+    display: flex;
+}
+
+.row {
+    padding: 35px;
+    width: 30%;
+}
+
+.nav {
+    position: sticky;
+    top:40px;
+    display: flex;
+    background-color: black;
+    color: white;
+    z-index: 9999;
+}
+
+.section-2 {
+    display: flex;
+    background-color: rgb(234, 234, 234, 0.978);
+    height: 500px;
+}
+
+.matter {
+    width: 70%;
+    line-height: 1.6;
+    height: 400px;
+}
+
+.side1 {
+    /* margin-top: 5px; */
+    margin-left: 90px;
+    width: 30%;
+    text-align: center;
+}
+
+/* Each news item row */
+.news-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    /* Space between icon & text */
+    margin-bottom: 15px;
+}
+
+/* Icon size */
+.news-item i {
+    font-size: 20px;
+}
+
+/* Remove default paragraph margin */
+.news-item p {
+    margin: 0;
+    text-align: left;
+}
+.i {
+    padding: 10px;
+}
+.art {
+    margin-left: 50px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 0px;
+
+}
+.col {
+    width: 30%;
+}
+
+.item {
+    margin-bottom: 30px;
+
+}
+
+.item-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-title i {
+    font-size: 20px;
+    color: black;
+}
+
+.desc {
+    margin: 5px 0 8px 30px;
+    line-height: 1.5;
+}
+
+.link {
+    color: black;
+    text-decoration: solid;
+    margin-left: 30px;
+    font-weight: bold;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.video-container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+.video-container iframe {
+    border: none;
+    width: 80%;
+    height: 300px;
+    display: block;
+    margin-left: 100px;
+}
+
+.video-title {
+    color: orangered;
+    font-size: 1.4em;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.menu1 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav1 p:hover {
+    color: darkorange;
+}
+
+.nav1:hover .menu1 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav1:hover .para1 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para1 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu2 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav2 p:hover {
+    color: darkorange;
+}
+
+.nav2:hover .menu2 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav2:hover .para2 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para2 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu3 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav3 p:hover {
+    color: darkorange;
+}
+
+.nav3:hover .menu3 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav3:hover .para3 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para3 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu4 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav4 p:hover {
+    color: darkorange;
+}
+
+.nav4:hover .menu4 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav4:hover .para4 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para4 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu5 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav5 p:hover {
+    color: darkorange;
+}
+
+.nav5:hover .menu5 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav5:hover .para5 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para5 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu6 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav6 p:hover {
+    color: darkorange;
+}
+
+.nav6:hover .menu6 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav6:hover .para6 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para6 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.menu7 {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    width: 250px;
+    height: auto;
+    color: black;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.nav7 p:hover {
+    color: darkorange;
+}
+
+.nav7:hover .menu7 {
+    display: block;
+    flex-direction: column;
+}
+
+.nav7:hover .para7 {
+    background-color: white;
+    color: darkorange;
+}
+
+.para7 p {
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    position: static;
+}
+
+.p1:hover {
+    background-color: #f9f9f9;
+    color: darkorange;
+}
+
+.p2:hover {
+    background-color: #f9f9f9;
+    color: darkorange;
+}
+
+.login:hover {
+    z-index: 999;
+}
+
+.icon {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 8px;
+}
+
+.main-div {
+    display: flex;
+    background-color: wheat;
+    width: 98%;
+    height: 450px;
+}
+
+.div p:hover {
+    color: darkorange;
+}
+
+.foot {
+    display: flex;
+    background-color: black;
+    color: white;
+}
+
+.space1 {
+    width: 120px;
+}
+
+.space2 {
+    width: 80px;
+}
+
+.space3 {
+    width: 200px;
+}
+
+.space4 {
+    width: 80px;
+}
+
+.foot i {
+    font-size: 50px;
+
+}
+
+.pr1 {
+    color: darkorange;
+}
+
+
+
+.main-block {
+    height: 200px;
+    width: 100%;
+    background-color: rgb(234, 234, 234, 0.978);
+    display: flex;
+    background:fixed
+}
+
+.d1 {
+    width: 10%;
+    text-align: center;
+}
+
+.art2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.art2-text {
+    width: 60%;
+    line-height: 1.6;
+}
+
+.video-container {
+    width: 40%;
+    text-align: center;
+    margin-right: 150px;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+}
+
+.video-title {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.main-recruit {
+    width: 100%;
+    height: 250px;
+    background-color: white;
+    justify-content: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+   
+}
+
+.logo img {
+    height: 140px;
+    width: auto;
+}
